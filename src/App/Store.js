@@ -1,6 +1,6 @@
 import { configureStore } from "@reduxjs/toolkit";
 import authenticationReducer from "../Slices/authenticationSlice";
-import themeReducer from "../store/themeSlice";
+import themeReducer from "../Slices/themeSlice";
 import cartReducer from "../Slices/cartSlice";
 import orderReducer from "../Slices/orderSlice";
 

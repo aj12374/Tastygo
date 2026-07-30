@@ -90,6 +90,7 @@ h1{
   padding: 24px;
   display: flex;
   flex-direction: column;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
   gap: 16px;
   transition: box-shadow 0.3s ease, transform 0.2s ease;
 }
@@ -123,7 +124,7 @@ h1{
 
 .order-status {
   background: rgba(255, 138, 61, 0.2);
-  color: #ffb57a;
+  color: #bd6318;
   padding: 4px 12px;
   border-radius: 999px;
   font-size: 12px;
@@ -166,7 +167,7 @@ h1{
 
 
 .order-items-list {
-  background: var(--card);
+  background: var(--border);
   border-radius: 12px;
   padding: 16px;
 }
@@ -200,7 +201,7 @@ h1{
 }
 
 .item-qty {
-  color: #ffb57a;
+  color: #bd6318;
   font-weight: 600;
 }
 

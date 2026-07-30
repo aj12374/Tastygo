@@ -218,6 +218,7 @@
 @media (max-width: 1100px) {
   .specials-section .specials-grid {
     grid-template-columns: repeat(3,1fr);
+    padding: 30px 10px;
   }
   .specials-section .specials-card {
   width: 100%;
@@ -225,8 +226,15 @@
    .card-front img {
     height: 55%;
   }
+  .card-front h3,
+  .card-back h3{
+    font-size: 26px;
+  }
 .card-back img{
   height: 40%;
+}
+.special-button{
+  padding: 12px 25px;
 }
 }
 

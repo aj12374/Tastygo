@@ -6,7 +6,7 @@ import Loginpage from "../Login/Login";
 //import { useCart } from "../../context/useCart";
 import "../../Components/Navbar/Navbar.css";
 import { useDispatch, useSelector } from "react-redux";
-import { toggleTheme } from "../../store/themeSlice";
+import { toggleTheme } from "../../Slices/themeSlice";
 
 
 import { logout } from "../../Slices/authenticationSlice";
